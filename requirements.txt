@@ -1,0 +1,9 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+gradio
+huggingface-hub>=0.18.0
+transformers>=4.35.0
+pyspellchecker
